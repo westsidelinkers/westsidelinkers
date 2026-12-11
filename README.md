@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Westside Linkers
 
-<!--
-**westsidelinkers/westsidelinkers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, useful tools for Linux and the web.
 
-Here are some ideas to get you started:
+## What I'm doing now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **nst** — a desktop network status panel for Fedora Sway Atomic that answers
+  "is my internet actually slow, and why?". v1.0 is feature-frozen; the v1.0.x
+  roadmap is next. → [nst](https://github.com/westsidelinkers/nst)
+- **My Fedora Sway Atomic desktop** — Tokyo Night Sway, Waybar, Rofi, Dunst and
+  SDDM configuration, version-controlled and documented. →
+  [Fedora-start-customization](https://github.com/westsidelinkers/Fedora-start-customization)
+- **MCP tooling** — experimenting with Model Context Protocol servers,
+  including Tailwind CSS tooling.
+
+## Where I'm heading
+
+- Grow **nst** through its v1.0.x roadmap: notifications, offline resilience,
+  diagnostics export, packet-loss and jitter trends, DNS benchmarking.
+- More **MCP** tooling and open-source contributions.
+- Keep the desktop configuration reproducible: one restore command, and tests
+  that prove it.
+
+## Working notes
+
+Most of my working files, design notes and handovers live on a local external
+drive, not in this repository. The two indexes kept there are `STATE-OF-WORK.md`
+(what is done, applied, pending) and `MANIFEST.md` (where each artifact lives).
+Only reviewed, self-contained material is published here.
