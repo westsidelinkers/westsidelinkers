@@ -13,6 +13,14 @@ I build small, useful tools for Linux and the web.
 - **MCP tooling** — experimenting with Model Context Protocol servers,
   including Tailwind CSS tooling.
 
+## Also building (private / not yet published)
+
+- **Kioo** - continuous website-health monitor for Kenyan businesses: crawl, diff against the baseline, alert only on regressions, explain in plain language. `Next.js · TypeScript · Postgres` · `Status: private, in development`
+- **Business Discovery** - single-owner workspace for discovering businesses, collecting source-backed evidence and validating opportunities. `Python · FastAPI · SvelteKit · Postgres` · `Status: private, in development`
+- **Boradar** - aggregates product complaints from Hacker News, GitHub and Product Hunt, clusters them and surfaces opportunities for builders. `Next.js · TypeScript` · `Status: private, in development`
+- **agent-runtime, agent-relay, agent-templates** - the local tooling behind my agent workflows: an orchestration runtime, a session-delegation viewer and a reusable GitHub workflow template. `Node · Python` · `Status: private tooling`
+- **Betslip** - a personal betting-slip tracker with a local web dashboard: records slips and legs, tracks the bankroll ledger and settles from pasted results. `Python · SQLite · Podman` · `Status: private`
+
 ## Where I'm heading
 
 - Grow **nst** through its v1.0.x roadmap: notifications, offline resilience,
